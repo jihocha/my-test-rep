@@ -1,3 +1,1 @@
-print("hello") > test.py
-
-
+print("hello")
